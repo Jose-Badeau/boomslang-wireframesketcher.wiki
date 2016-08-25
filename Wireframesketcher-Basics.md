@@ -1,0 +1,1 @@
+From the wireframesketcher tool the screens files are used as a abstract version of the concrete UIs
